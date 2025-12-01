@@ -114,8 +114,9 @@ class _AvailableUsersScreenState extends State<AvailableUsersScreen> {
                                         child,
                                         loadingProgress,
                                       ) {
-                                        if (loadingProgress == null)
+                                        if (loadingProgress == null) {
                                           return child;
+                                        }
                                         return Container(
                                           width: 48,
                                           height: 48,
